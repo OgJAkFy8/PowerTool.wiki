@@ -1,13 +1,16 @@
-# PowerTool.ps1  
+## PowerTool.ps1 
 
-### Functions 
-   * PowerTool-Functions 
-   * Edit-PtLog 
-   * AdminTools - This is what invokes the programs in the **AdminTools** drop-down list
+### Functions Folder 
+   * PowerTool-Functions.ps1 - Called from the PowerTools.ps1 and then calls the next two files 
+   * Edit-PtLog.ps1 - This makes the changes to the log screen 
+   * AdminTools.ps1 - This is what invokes the programs in the **AdminTools** drop-down list
 
-### Scripts 
+### Scripts Folder 
   * Currently filled with Temp files
 
-### Images 
-  * This is ignored, but used for some of the images for later documentation.
+### Logs Folder
+  * Currently empty.  A location for log files.
+
+### Images Folder 
+  * This is gitignored, but used for some of the images for later documentation.
 
