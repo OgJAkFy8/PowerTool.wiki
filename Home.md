@@ -1,7 +1,5 @@
-# Welcome!
-
 ## The idea 
-This is to create a **IT Helpdesk Tool **for troubleshooting remote (and local) workstations.
+This is to create a **IT Helpdesk Tool** for troubleshooting remote (and local) workstations.
 
 _This is a GUI menu and "Shell" for any tools you want to add to it. It is non-functional as it is currently published._
 
