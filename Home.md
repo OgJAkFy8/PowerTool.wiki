@@ -7,3 +7,5 @@ The PowerTool.ps1 creates a GUI menu and calls functions from the Function Direc
 
 ## Running PowerTool
 Running PowerTool.ps1 will start open the main menu. Type in a local workstation name or IP address and click Connect. Once connected to a workstation it will populate the full list of drop down menus.
+
+![Main Menu](https://github.com/OgJAkFy8/PowerTool/blob/master/Images/PowerToolMainScreen.jpg)
